@@ -1,0 +1,5 @@
+<mvc:View controllerName="com.ticel.optimizadorcarga.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="App"/>
+</mvc:View>
